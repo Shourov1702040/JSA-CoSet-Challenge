@@ -1,0 +1,243 @@
+{
+ "started": "2026-12-31 16:27:12",
+ "status": "complete",
+ "quick": false,
+ "config": {
+  "port": 9100,
+  "discovery_port": 9101,
+  "edge_counts": "auto",
+  "cache_overlap": [
+   "low",
+   "high"
+  ],
+  "rounds": 60,
+  "methods": [
+   "coset-masked",
+   "common-masked",
+   "independent",
+   "hash-common-masked",
+   "blake2-common-masked",
+   "hmac-per-server"
+  ],
+  "cache_mib_per_edge": 24,
+  "packages": 24,
+  "popularity_skew": 0.8,
+  "seed": 5,
+  "deadline_seconds": 60,
+  "sampled_blocks": 460,
+  "operational_test": true
+ },
+ "cloud": {
+  "python": "3.12.5",
+  "numpy": "2.5.4",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+  "system": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 8,
+  "blas_threads": "1",
+  "timer": "time.perf_counter",
+  "time": "2026-12-31 16:27:12"
+ },
+ "edge_devices": [
+  {
+   "host": "raspberrypi",
+   "model": "Raspberry Pi 4 Model B Rev 1.5",
+   "cores": 4,
+   "sha2_instructions": false,
+   "machine": "aarch64",
+   "system": "Linux-6.18.60+rpt-rpi-v8-aarch64-with-glibc2.41",
+   "python": "3.13.5",
+   "numpy": "2.2.4",
+   "memory": "8007264 kB",
+   "address": "192.168.1.111",
+   "instances": 4,
+   "rtt_ms": 3.8487500005430775,
+   "rates": {
+    "polynomial_MBps": 209.35302971985206,
+    "hmac_sha256_MBps": 170.4223087028046,
+    "blake2b_MBps": 259.25250817975177
+   }
+  },
+  {
+   "host": "kali-raspberrypi",
+   "model": "Raspberry Pi 5 Model B Rev 1.1",
+   "cores": 4,
+   "sha2_instructions": true,
+   "machine": "aarch64",
+   "system": "Linux-6.12.34+rpt-rpi-2712-aarch64-with-glibc2.43",
+   "python": "3.14.11",
+   "numpy": "2.4.6",
+   "memory": "8252880 kB",
+   "address": "192.168.1.115",
+   "instances": 4,
+   "rtt_ms": 2.5816500001383247,
+   "rates": {
+    "polynomial_MBps": 472.8052952249204,
+    "hmac_sha256_MBps": 955.1734127160179,
+    "blake2b_MBps": 377.2525806263757
+   }
+  }
+ ],
+ "objects": "generated packages of 0.5-8 MiB",
+ "deployments": [
+  {
+   "cache_overlap": "low",
+   "edges": 2,
+   "replication": 1.2307692307692308,
+   "copies": 20,
+   "distinct": 16,
+   "objects_sent_bytes": 50331648,
+   "objects_sent_seconds": 27.482103700000152,
+   "preprocessing_ms": {
+    "coset-masked": 0.004800000169780105,
+    "common-masked": 0.0036999990697950125,
+    "independent": 0.0020000006770715117,
+    "hash-common-masked": 0.0025000008463393897,
+    "blake2-common-masked": 0.0015000005078036338,
+    "hmac-per-server": 0.0021000014385208488
+   },
+   "edge_temperature_C": [
+    43.329,
+    43.329
+   ]
+  },
+  {
+   "cache_overlap": "high",
+   "edges": 2,
+   "replication": 2.0,
+   "copies": 22,
+   "distinct": 11,
+   "objects_sent_bytes": 15728640,
+   "objects_sent_seconds": 8.862226999997802,
+   "preprocessing_ms": {
+    "coset-masked": 0.0027999994927085936,
+    "common-masked": 0.0022999993234407157,
+    "independent": 0.0015000005078036338,
+    "hash-common-masked": 0.0017000020307023078,
+    "blake2-common-masked": 0.0017999991541728377,
+    "hmac-per-server": 0.0008999995770864189
+   },
+   "edge_temperature_C": [
+    50.147,
+    50.147
+   ]
+  },
+  {
+   "cache_overlap": "low",
+   "edges": 4,
+   "replication": 1.8113207547169812,
+   "copies": 42,
+   "distinct": 20,
+   "objects_sent_bytes": 66060288,
+   "objects_sent_seconds": 34.83613990000231,
+   "preprocessing_ms": {
+    "coset-masked": 0.0029000002541579306,
+    "common-masked": 0.0017999991541728377,
+    "independent": 0.0013000026228837669,
+    "hash-common-masked": 0.0016000012692529708,
+    "blake2-common-masked": 0.0013999997463542968,
+    "hmac-per-server": 0.0018000027921516448
+   },
+   "edge_temperature_C": [
+    51.121,
+    51.121,
+    51.121,
+    51.121
+   ]
+  },
+  {
+   "cache_overlap": "high",
+   "edges": 4,
+   "replication": 4.0,
+   "copies": 44,
+   "distinct": 11,
+   "objects_sent_bytes": 45088768,
+   "objects_sent_seconds": 23.60154809999949,
+   "preprocessing_ms": {
+    "coset-masked": 0.0029000002541579306,
+    "common-masked": 0.0036000019463244826,
+    "independent": 0.0022999993234407157,
+    "hash-common-masked": 0.0031999989005271345,
+    "blake2-common-masked": 0.0027999994927085936,
+    "hmac-per-server": 0.0030999981390777975
+   },
+   "edge_temperature_C": [
+    54.53,
+    54.53,
+    54.53,
+    54.53
+   ]
+  },
+  {
+   "cache_overlap": "low",
+   "edges": 8,
+   "replication": 3.3391304347826085,
+   "copies": 90,
+   "distinct": 24,
+   "objects_sent_bytes": 145752064,
+   "objects_sent_seconds": 23.237231999999494,
+   "preprocessing_ms": {
+    "coset-masked": 0.0031000017770566046,
+    "common-masked": 0.0030000010156072676,
+    "independent": 0.0015000005078036338,
+    "hash-common-masked": 0.0031999989005271345,
+    "blake2-common-masked": 0.0026000016077887267,
+    "hmac-per-server": 0.0017000020307023078
+   },
+   "edge_temperature_C": [
+    56.965,
+    56.965,
+    56.478,
+    56.478,
+    46.85,
+    46.85,
+    47.4,
+    47.4
+   ]
+  },
+  {
+   "cache_overlap": "high",
+   "edges": 8,
+   "replication": 8.0,
+   "copies": 88,
+   "distinct": 11,
+   "objects_sent_bytes": 83361792,
+   "objects_sent_seconds": 24.574642499999754,
+   "preprocessing_ms": {
+    "coset-masked": 0.0030999981390777975,
+    "common-masked": 0.0031000017770566046,
+    "independent": 0.0012999989849049598,
+    "hash-common-masked": 0.0016000012692529708,
+    "blake2-common-masked": 0.0017000020307023078,
+    "hmac-per-server": 0.0013000026228837669
+   },
+   "edge_temperature_C": [
+    56.478,
+    56.478,
+    56.478,
+    56.478,
+    48.5,
+    48.5,
+    50.15,
+    50.15
+   ]
+  }
+ ],
+ "labels": {
+  "coset-masked": "Masked coset points",
+  "common-masked": "Masked common point",
+  "coset": "Coset points, unmasked",
+  "common": "Common point, unmasked",
+  "independent": "Independent points",
+  "hash-common-masked": "Masked common HMAC-SHA256",
+  "blake2-common-masked": "Masked common BLAKE2b",
+  "hmac-common": "MVMS-HMAC-style",
+  "hmac-per-server": "HMAC, per-server key",
+  "blake2-per-server": "BLAKE2b, per-server key",
+  "merkle-root": "MEDI-V-style MHT root",
+  "merkle-sampled": "EDI-V-style, sampled",
+  "algsig-tags": "EDI-SA-style, sampled + tags",
+  "algsig-fresh": "EDI-DA-style, sampled",
+  "matrix": "Matrix PoR adaptation"
+ }
+}

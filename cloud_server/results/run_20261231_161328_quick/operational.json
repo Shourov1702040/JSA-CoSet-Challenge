@@ -1,0 +1,128 @@
+[
+ {
+  "scenario": "no fault",
+  "verdicts": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 250.43640000149026,
+  "retries": 0
+ },
+ {
+  "scenario": "one element of object 0 changed at edge 1",
+  "verdicts": {
+   "0": "pass",
+   "1": "fail-mismatch",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "fail-mismatch",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 252.05740000092192,
+  "retries": 0
+ },
+ {
+  "scenario": "object 0 missing at edge 0",
+  "verdicts": {
+   "0": "fail-missing",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "fail-missing",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 251.44759999966482,
+  "retries": 0
+ },
+ {
+  "scenario": "new version of object 0 delivered to edge 0 only",
+  "verdicts": {
+   "0": "pass",
+   "1": "fail-stale",
+   "2": "fail-stale",
+   "3": "fail-stale"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "fail-stale",
+   "2": "fail-stale",
+   "3": "fail-stale"
+  },
+  "as_expected": true,
+  "audit_ms": 167.62350000135484,
+  "retries": 0
+ },
+ {
+  "scenario": "new version delivered to all holders",
+  "verdicts": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 257.78949999948964,
+  "retries": 0
+ },
+ {
+  "scenario": "edge 1 misses the 1.0 s deadline twice",
+  "verdicts": {
+   "0": "pass",
+   "1": "timeout",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "timeout",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 2022.6268000005803,
+  "retries": 1
+ },
+ {
+  "scenario": "deadline met again",
+  "verdicts": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "expected": {
+   "0": "pass",
+   "1": "pass",
+   "2": "pass",
+   "3": "pass"
+  },
+  "as_expected": true,
+  "audit_ms": 298.2224999977916,
+  "retries": 0
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "port": 9100,
+  "discovery_port": 9101,
+
+  "edge_counts": "auto",
+  "cache_overlap": ["low", "high"],
+  "rounds": 60,
+  "methods": ["coset-masked", "common-masked", "independent", "hash-common-masked", "blake2-common-masked", "hmac-per-server"],
+
+  "cache_mib_per_edge": 24,
+  "packages": 24,
+  "popularity_skew": 0.8,
+  "seed": 5,
+
+  "deadline_seconds": 60,
+  "sampled_blocks": 460,
+  "operational_test": true
+}

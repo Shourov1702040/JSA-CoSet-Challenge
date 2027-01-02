@@ -1,0 +1,73 @@
+Physical experiment
+  started   2026-12-31 16:13:28
+  status    complete
+  objects   generated packages of 0.5-8 MiB
+
+Edge devices
+  raspberrypi: Raspberry Pi 4 Model B Rev 1.5, 4 cores, SHA-2 instructions: False, 4 edge server(s), round trip 2.75 ms
+    speed: polynomial 209, HMAC-SHA256 170, BLAKE2b 260 MB/s
+  kali-raspberrypi: Raspberry Pi 5 Model B Rev 1.1, 4 cores, SHA-2 instructions: True, 4 edge server(s), round trip 2.55 ms
+    speed: polynomial 486, HMAC-SHA256 1018, BLAKE2b 403 MB/s
+
+2 edge server(s), low cache overlap (rho = 1.23)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              172.1    176.0      91.0    163.4     163.4     3/3
+  Masked common point              173.0    176.5      71.0    164.1     164.1     3/3
+  Independent points               171.9    174.9      81.0    163.8     163.8     3/3
+  Masked common HMAC-SHA256        156.0    216.1      25.8    148.0     148.0     3/3
+  Masked common BLAKE2b            109.8    110.3     109.6     98.9      99.0     3/3
+  HMAC, per-server key             155.2    155.5      32.8    147.9     147.9     3/3
+
+2 edge server(s), high cache overlap (rho = 2.00)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              172.5    208.6      94.6    159.6     159.7     3/3
+  Masked common point              169.8    170.1      44.1    159.7     159.8     3/3
+  Independent points               175.6    175.7      74.7    160.8     160.8     3/3
+  Masked common HMAC-SHA256        156.5    157.3      16.1    147.9     148.0     3/3
+  Masked common BLAKE2b            106.5    107.0      68.0     98.9      98.9     3/3
+  HMAC, per-server key             155.2    155.7      30.4    147.7     147.8     3/3
+
+4 edge server(s), low cache overlap (rho = 1.81)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              255.8    257.2     137.3    246.1     243.1     3/3
+  Masked common point              255.5    255.6      85.6    244.9     243.7     3/3
+  Independent points               250.9    257.2     132.7    244.0     242.7     3/3
+  Masked common HMAC-SHA256        161.0    161.6      33.3    148.8     148.5     3/3
+  Masked common BLAKE2b            149.4    151.2     148.9    100.3      99.8     3/3
+  HMAC, per-server key             157.5    158.3      59.8    148.7     148.3     3/3
+
+4 edge server(s), high cache overlap (rho = 4.00)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              254.1    254.8      81.7    241.9     239.9     3/3
+  Masked common point              254.4    255.9      45.2    241.4     240.9     3/3
+  Independent points               252.3    257.4     117.9    242.0     235.8     3/3
+  Masked common HMAC-SHA256        158.3    161.9      16.4    148.5     148.1     3/3
+  Masked common BLAKE2b            108.5    110.5      68.3    100.5      99.9     3/3
+  HMAC, per-server key             159.4    161.9      58.8    149.0     148.4     3/3
+
+8 edge server(s), low cache overlap (rho = 3.34)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              263.9    270.1     148.3    247.8     246.1     3/3
+  Masked common point              260.1    262.8      96.5    245.9     245.1     3/3
+  Independent points               255.9    258.4     237.4    243.7     242.5     3/3
+  Masked common HMAC-SHA256        162.5    164.8      36.2    149.2     148.5     3/3
+  Masked common BLAKE2b            158.2    161.6     157.8    100.2      99.7     3/3
+  HMAC, per-server key             158.0    166.5     116.8    152.6     148.4     3/3
+
+8 edge server(s), high cache overlap (rho = 8.00)
+  method                        audit ms      p95  cloud ms  edge ms  edge CPU    passed
+  Masked coset points              252.9    259.2      73.1    242.2     240.8     3/3
+  Masked common point              254.7    259.3      47.5    243.6     240.5     3/3
+  Independent points               250.1    253.3     208.8    243.4     236.2     3/3
+  Masked common HMAC-SHA256        158.0    162.7      15.1    148.9     148.4     3/3
+  Masked common BLAKE2b            109.1    112.5      67.4    101.4      99.8     3/3
+  HMAC, per-server key             158.6    159.9     116.3    149.0     148.5     3/3
+
+Operational test (deliberate faults)
+  ok  no fault: {'0': 'pass', '1': 'pass', '2': 'pass', '3': 'pass'}  250 ms
+  ok  one element of object 0 changed at edge 1: {'0': 'pass', '1': 'fail-mismatch', '2': 'pass', '3': 'pass'}  252 ms
+  ok  object 0 missing at edge 0: {'0': 'fail-missing', '1': 'pass', '2': 'pass', '3': 'pass'}  251 ms
+  ok  new version of object 0 delivered to edge 0 only: {'0': 'pass', '1': 'fail-stale', '2': 'fail-stale', '3': 'fail-stale'}  168 ms
+  ok  new version delivered to all holders: {'0': 'pass', '1': 'pass', '2': 'pass', '3': 'pass'}  258 ms
+  ok  edge 1 misses the 1.0 s deadline twice: {'0': 'pass', '1': 'timeout', '2': 'pass', '3': 'pass'}  2023 ms
+  ok  deadline met again: {'0': 'pass', '1': 'pass', '2': 'pass', '3': 'pass'}  298 ms
