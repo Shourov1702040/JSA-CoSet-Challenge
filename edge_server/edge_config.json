@@ -1,0 +1,6 @@
+{
+  "cloud_ip": "auto",
+  "port": 9100,
+  "discovery_port": 9101,
+  "instances": 4
+}
